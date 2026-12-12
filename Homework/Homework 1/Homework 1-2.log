@@ -1,0 +1,11 @@
+LTspice 24.0.12 for Windows
+Circuit: *
+Start Time: Sat Feb  1 19:05:04 2025
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.544 seconds.
+
